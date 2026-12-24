@@ -18,6 +18,12 @@
     "num-predict": "tsx src/03-model-parameters/06-num-predict.ts",
     "num-context": "tsx src/03-model-parameters/07-num-context.ts",
     "stop-sequences": "tsx src/03-model-parameters/08-stop-sequences.ts",
+    "stream": "tsx src/04-streaming/01-basic-streaming.ts",
+    "stream-callback": "tsx src/04-streaming/02-callback-streaming.ts",
+    "stream-generator": "tsx src/04-streaming/03-async-generator.ts",
+    "stream-cancel:gitbash": "winpty node.exe --import tsx src/04-streaming/04-cancel-stream.ts",
+    "stream-ttft": "tsx src/04-streaming/05-ttft.ts",
+    "stream-service": "tsx src/04-streaming/06-stream-service.ts",
     "typecheck": "tsc --noEmit"
   },
   "keywords": [],
