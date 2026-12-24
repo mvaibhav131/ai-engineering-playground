@@ -5,6 +5,11 @@
   "main": "index.js",
   "scripts": {
     "llm": "tsx src/01-llm-basics/index.ts",
+    "zero-shot": "tsx src/02-prompt-engineering/01-zero-shot.ts",
+    "one-shot": "tsx src/02-prompt-engineering/02-one-shot.ts",
+    "few-shot": "tsx src/02-prompt-engineering/03-few-shot.ts",
+    "system-prompt": "tsx src/02-prompt-engineering/04-system-prompt.ts",
+    "role-prompt": "tsx src/02-prompt-engineering/05-role-prompting.ts",
     "typecheck": "tsc --noEmit"
   },
   "keywords": [],
