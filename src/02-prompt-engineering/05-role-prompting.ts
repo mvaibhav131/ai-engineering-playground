@@ -36,3 +36,5 @@ async function main() {
 }
 
 main().catch(console.error);
+
+// Note: Role prompting helps tailor the AI's responses to specific perspectives or expertise levels.

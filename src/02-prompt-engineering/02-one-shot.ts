@@ -30,3 +30,5 @@ async function main() {
 }
 
 main().catch(console.error);
+
+// Note: One-shot prompting provides a single example to guide the AI's responses, which can improve accuracy for specific tasks.

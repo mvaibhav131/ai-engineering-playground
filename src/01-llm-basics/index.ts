@@ -71,3 +71,5 @@ async function askAI(prompt: string) {
 
 askAI("What is Node.js? Explain in simple words.")
 .catch(console.error);
+
+// Note: This script demonstrates how to interact with the Ollama API to generate responses from a language model.

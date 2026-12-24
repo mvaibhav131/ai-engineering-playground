@@ -73,3 +73,5 @@ async function main() {
 }
 
 main().catch(console.error);
+
+// Note: Few-shot prompting provides examples to guide the AI's responses, improving accuracy for specific tasks.

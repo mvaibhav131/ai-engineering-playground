@@ -22,3 +22,5 @@ async function main() {
 }
 
 main().catch(console.error);
+
+// Note: System prompts set the overall behavior and constraints for the AI's responses.

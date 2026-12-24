@@ -25,3 +25,5 @@ async function main() {
 }
 
 main().catch(console.error);
+
+// Note: Zero-shot prompting relies solely on the model's pre-existing knowledge without providing any examples.
