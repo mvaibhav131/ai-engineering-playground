@@ -43,6 +43,15 @@
     "retry-validation": "tsx src/06-structured-output/07-retry-validation.ts",
     "email-extractor": "tsx src/06-structured-output/08-information-extraction.ts",
     "structured-service": "tsx src/06-structured-output/09-structured-service.ts",
+    "sdk-generate": "tsx src/07-ollama-sdk/01-generate.ts",
+    "sdk-chat": "tsx src/07-ollama-sdk/02-chat.ts",
+    "sdk-stream": "tsx src/07-ollama-sdk/03-streaming.ts",
+    "sdk-stream:gitbash": "winpty node.exe --import tsx src/07-ollama-sdk/03-streaming.ts",
+    "sdk-structured": "tsx src/07-ollama-sdk/04-structured-output.ts",
+    "sdk-models": "tsx src/07-ollama-sdk/05-model-management.ts",
+    "sdk-embed": "tsx src/07-ollama-sdk/06-embeddings-intro.ts",
+    "sdk-similarity": "tsx src/07-ollama-sdk/06-cosine-similarity.ts",
+    "sdk-service": "tsx src/07-ollama-sdk/07-sdk-service.ts",
     "typecheck": "tsc --noEmit"
   },
   "keywords": [],
@@ -64,6 +73,7 @@
   },
   "dependencies": {
     "dotenv": "^18.0.10",
+    "ollama": "^0.6.4",
     "zod": "^4.6.7"
   }
 }
