@@ -34,6 +34,15 @@
     "chat-summary": "tsx src/05-chat-memory/08-summarization.ts",
     "chat-service:gitbash": "winpty node.exe --import tsx src/05-chat-memory/09-chat-service.ts",
     "auto-memory:gitbash": "winpty node.exe --import tsx src/05-chat-memory/10-automatic-memory-extraction.ts",
+    "unstructured": "tsx src/06-structured-output/01-unstructured-output.ts",
+    "json-mode": "tsx src/06-structured-output/02-json-mode.ts",
+    "json-schema": "tsx src/06-structured-output/03-json-schema.ts",
+    "zod-validation": "tsx src/06-structured-output/04-zod-validation.ts",
+    "type-inference": "tsx src/06-structured-output/05-type-inference.ts",
+    "nested-output": "tsx src/06-structured-output/06-nested-output.ts",
+    "retry-validation": "tsx src/06-structured-output/07-retry-validation.ts",
+    "email-extractor": "tsx src/06-structured-output/08-information-extraction.ts",
+    "structured-service": "tsx src/06-structured-output/09-structured-service.ts",
     "typecheck": "tsc --noEmit"
   },
   "keywords": [],
@@ -54,6 +63,7 @@
     "typescript": "^7.1.2"
   },
   "dependencies": {
-    "dotenv": "^18.0.10"
+    "dotenv": "^18.0.10",
+    "zod": "^4.6.7"
   }
 }
