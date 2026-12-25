@@ -50,8 +50,17 @@
     "sdk-structured": "tsx src/07-ollama-sdk/04-structured-output.ts",
     "sdk-models": "tsx src/07-ollama-sdk/05-model-management.ts",
     "sdk-embed": "tsx src/07-ollama-sdk/06-embeddings-intro.ts",
-    "sdk-similarity": "tsx src/07-ollama-sdk/06-cosine-similarity.ts",
-    "sdk-service": "tsx src/07-ollama-sdk/07-sdk-service.ts",
+    "sdk-similarity": "tsx src/07-ollama-sdk/07-cosine-similarity.ts",
+    "sdk-service": "tsx src/07-ollama-sdk/08-sdk-service.ts",
+    "compatible-api": "tsx src/08-cloud-llm/01-compatible-api.ts",
+    "openai-sdk": "tsx src/08-cloud-llm/02-openai-sdk.ts",
+    "openai-chat": "tsx src/08-cloud-llm/03-chat-completions.ts",
+    "openai-stream:gitbash": "winpty node.exe --import tsx src/08-cloud-llm/04-streaming.ts",
+    "openai-structured": "tsx src/08-cloud-llm/05-structured-output.ts",
+    "token-cost": "tsx src/08-cloud-llm/06-token-cost.ts",
+    "model-switching": "tsx src/08-cloud-llm/07-model-switching.ts",
+    "model-fallback": "tsx src/08-cloud-llm/08-model-fallback.ts",
+    "provider-abstraction": "tsx src/08-cloud-llm/09-provider-abstraction.ts",
     "typecheck": "tsc --noEmit"
   },
   "keywords": [],
@@ -74,6 +83,7 @@
   "dependencies": {
     "dotenv": "^18.0.10",
     "ollama": "^0.6.4",
+    "openai": "^7.82.1",
     "zod": "^4.6.7"
   }
 }
